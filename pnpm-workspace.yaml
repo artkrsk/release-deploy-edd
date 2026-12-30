@@ -6,7 +6,7 @@ allowBuilds:
   '@arts/github-release-browser': true
   '@arts/github-release-browser@https://codeload.github.com/artkrsk/github-release-browser/tar.gz/72aef1a6e4ab50ef021fce9602c1f3c22cccd2b9': true
   '@arts/release-deploy-core': true
-  '@arts/release-deploy-core@https://codeload.github.com/artkrsk/arts-release-deploy-core/tar.gz/f777d075ca1a5cade3694aa78e0369a16f574860': true
+  '@arts/release-deploy-core@https://codeload.github.com/artkrsk/arts-release-deploy-core/tar.gz/138b1f1870287052270d6f5fa4bfc7dc7493f468': true
   # sass pulls @parcel/watcher for its own CLI --watch, which this build never uses
   '@parcel/watcher': false
   esbuild: true
@@ -14,9 +14,6 @@ allowBuilds:
   # postinstall does is write .git/hooks, which package.json#prepare does explicitly.
   lefthook: false
 overrides:
-  # archiver 8 still asks for readdir-glob 3, which holds minimatch at 10. readdir-glob 4
-  # moves to minimatch 11 itself: drop this once archiver picks it up.
-  readdir-glob@3>minimatch: ^11.0.8
   # Types and tests only, WordPress ships its own copy of the components. They ask for a
   # fixed uuid from 33.1 on: drop this with that update.
   '@wordpress/components@30>uuid': ^11.1.1

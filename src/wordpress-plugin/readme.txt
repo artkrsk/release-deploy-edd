@@ -4,7 +4,7 @@ Tags:               easy-digital-downloads, github, workflow, webhook, automatio
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.1.5
+Stable tag: 1.1.6
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0
 GitHub Plugin URI: https://github.com/artkrsk/release-deploy-edd/
@@ -142,7 +142,7 @@ Initial public release.
 
 == Changelog ==
 
-= 1.1.6 =
+= 1.1.6 – December 30, 2026 =
 * improved: the script for the settings and file status is less than half the size.
 * fixed: the file status left out parts of some error messages that contained HTML.
 

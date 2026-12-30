@@ -53,6 +53,10 @@
 
 * improved: confirmed compatibility with WordPress 7.0.
 
+## 1.0.1 – December 1, 2025
+
+* improved: confirmed compatibility with WordPress 6.9.
+
 ## 1.0.0 – November 8, 2025
 
 * Initial public release.

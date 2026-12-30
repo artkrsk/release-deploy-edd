@@ -142,6 +142,10 @@ Initial public release.
 
 == Changelog ==
 
+= 1.1.6 =
+* improved: the script for the settings and file status is less than half the size.
+* fixed: the file status left out parts of some error messages that contained HTML.
+
 = 1.1.5 – November 22, 2026 =
 * added: the PHP error log says why a download from GitHub failed.
 * improved: requests to GitHub give up after 10 seconds instead of 30.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.6 – December 30, 2026
+
+* improved: the script for the settings and file status is less than half the size.
+* fixed: the file status left out parts of some error messages that contained HTML.
+
 ## 1.1.5 – November 22, 2026
 
 * added: the PHP error log says why a download from GitHub failed.
